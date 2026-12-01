@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learnify - Online Learning Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Learnify</h2>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-buttons">
+                <a href="#contact" class="login">Login</a>
+                <a href="#contact" class="signup">Sign Up</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <h1>Unlock Your Potential with Online Learning</h1>
+
+            <p>
+                Join our learning platform and explore new skills.
+                Learn anytime, anywhere with Learnify.
+            </p>
+
+            <form class="search-form" action="#courses">
+                <input type="search"
+                       placeholder="What do you want to learn?"
+                       aria-label="Search courses">
+                <button type="submit">Find Courses</button>
+            </form>
+        </section>
+
+        <!-- Categories -->
+        <section class="categories" id="categories">
+            <h2>Popular Categories</h2>
+
+            <div class="category-grid">
+
+                <article class="category-card">
+                    <span>💻</span>
+                    <h3>Programming</h3>
+                </article>
+
+                <article class="category-card">
+                    <span>🌐</span>
+                    <h3>Web Development</h3>
+                </article>
+
+                <article class="category-card">
+                    <span>🎨</span>
+                    <h3>Design</h3>
+                </article>
+
+                <article class="category-card">
+                    <span>📚</span>
+                    <h3>Academics</h3>
+                </article>
+
+                <article class="category-card">
+                    <span>🔬</span>
+                    <h3>Science</h3>
+                </article>
+
+                <article class="category-card">
+                    <span>📊</span>
+                    <h3>Fundamentals</h3>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Featured Courses -->
+        <section class="courses" id="courses">
+
+            <h2>Our Featured Courses</h2>
+
+            <div class="course-grid">
+
+                <article class="course-card">
+                    <img src="https://placehold.co/600x350/e8f0ff/2457a7?text=Python"
+                         alt="Python programming course">
+                    <div class="course-info">
+                        <h3>Python Programming</h3>
+                        <p>Learn Python from basic to advanced concepts.</p>
+                        <span>Beginner Level</span>
+                        <a href="#contact">Explore Course</a>
+                    </div>
+                </article>
+
+                <article class="course-card">
+                    <img src="https://placehold.co/600x350/e8f0ff/2457a7?text=Web+Development"
+                         alt="Web development course">
+                    <div class="course-info">
+                        <h3>Web Development</h3>
+                        <p>Learn HTML and CSS to create websites.</p>
+                        <span>Beginner Level</span>
+                        <a href="#contact">Explore Course</a>
+                    </div>
+                </article>
+
+                <article class="course-card">
+                    <img src="https://placehold.co/600x350/e8f0ff/2457a7?text=Design+Thinking"
+                         alt="Design thinking course">
+                    <div class="course-info">
+                        <h3>Design Thinking</h3>
+                        <p>Learn creative thinking and problem solving.</p>
+                        <span>Beginner Level</span>
+                        <a href="#contact">Explore Course</a>
+                    </div>
+                </article>
+
+                <article class="course-card">
+                    <img src="https://placehold.co/600x350/e8f0ff/2457a7?text=Subject+4"
+                         alt="Fourth subject course">
+                    <div class="course-info">
+                        <h3>Subject 4</h3>
+                        <p>Explore important concepts and fundamentals.</p>
+                        <span>Beginner Level</span>
+                        <a href="#contact">Explore Course</a>
+                    </div>
+                </article>
+
+                <article class="course-card">
+                    <img src="https://placehold.co/600x350/e8f0ff/2457a7?text=Subject+5"
+                         alt="Fifth subject course">
+                    <div class="course-info">
+                        <h3>Subject 5</h3>
+                        <p>Improve your knowledge with useful lessons.</p>
+                        <span>Beginner Level</span>
+                        <a href="#contact">Explore Course</a>
+                    </div>
+                </article>
+
+                <article class="course-card">
+                    <img src="https://placehold.co/600x350/e8f0ff/2457a7?text=Subject+6"
+                         alt="Sixth subject course">
+                    <div class="course-info">
+                        <h3>Subject 6</h3>
+                        <p>Build your skills with simple learning material.</p>
+                        <span>Beginner Level</span>
+                        <a href="#contact">Explore Course</a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Course Filters -->
+        <section class="filters">
+            <h2>Find Your Course</h2>
+
+            <div class="filter-box">
+                <label>
+                    Course Level
+                    <select>
+                        <option>All Levels</option>
+                        <option>Beginner</option>
+                        <option>Intermediate</option>
+                        <option>Advanced</option>
+                    </select>
+                </label>
+
+                <label>
+                    Price
+                    <select>
+                        <option>All Prices</option>
+                        <option>Free</option>
+                        <option>Paid</option>
+                    </select>
+                </label>
+
+                <label class="certificate">
+                    <input type="checkbox">
+                    Certificate Available
+                </label>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials">
+            <h2>What Our Students Say</h2>
+
+            <div class="review-grid">
+
+                <article class="review-card">
+                    <h3>Rahul Sharma</h3>
+                    <p>★★★★★</p>
+                    <p>
+                        Learnify makes learning easy and interesting.
+                    </p>
+                </article>
+
+                <article class="review-card">
+                    <h3>Priya Verma</h3>
+                    <p>★★★★★</p>
+                    <p>
+                        The courses are simple and easy to understand.
+                    </p>
+                </article>
+
+                <article class="review-card">
+                    <h3>Aman Kumar</h3>
+                    <p>★★★★★</p>
+                    <p>
+                        This platform helps me improve my skills.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Pricing -->
+        <section class="pricing" id="pricing">
+            <h2>Our Pricing Plans</h2>
+
+            <div class="price-grid">
+
+                <article class="price-card">
+                    <h3>Basic Plan</h3>
+                    <h2>Free</h2>
+                    <ul>
+                        <li>Basic Courses</li>
+                        <li>Learning Resources</li>
+                        <li>Student Support</li>
+                    </ul>
+                    <a href="#contact">Get Started</a>
+                </article>
+
+                <article class="price-card">
+                    <h3>Premium Plan</h3>
+                    <h2>₹499</h2>
+                    <ul>
+                        <li>All Courses</li>
+                        <li>Learning Resources</li>
+                        <li>Priority Support</li>
+                    </ul>
+                    <a href="#contact">Get Started</a>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Contact Form -->
+        <section class="contact" id="contact">
+            <h2>Contact Us</h2>
+
+            <form class="contact-form">
+
+                <label for="name">Your Name</label>
+                <input type="text" id="name"
+                       placeholder="Enter your name" required>
+
+                <label for="email">Your Email</label>
+                <input type="email" id="email"
+                       placeholder="Enter your email" required>
+
+                <label for="message">Your Message</label>
+                <textarea id="message"
+                          placeholder="Write your message"
+                          required></textarea>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <h2>Learnify</h2>
+
+        <p>Learn New Skills. Build Your Future.</p>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <p>© 2026 Learnify. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
